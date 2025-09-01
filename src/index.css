@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Cairo', system-ui, sans-serif;
+}
+
+/* RTL Setup */
+html {
+  direction: rtl;
+}
+
+/* DatePicker Custom Styles */
+.react-datepicker {
+  font-family: 'Cairo', system-ui, sans-serif !important;
+  direction: rtl;
+}
+
+.react-datepicker__header {
+  background-color: #1E882F !important;
+  color: white;
+}
+
+.react-datepicker__current-month,
+.react-datepicker__day-name,
+.react-datepicker-time__header {
+  color: white !important;
+}
+
+.react-datepicker__day--selected {
+  background-color: #1E882F !important;
+}
+
+.react-datepicker__time-container .react-datepicker__time {
+  direction: ltr;
+}
+
+.react-datepicker__time-container .react-datepicker__time .react-datepicker__time-box ul.react-datepicker__time-list li.react-datepicker__time-list-item--selected {
+  background-color: #1E882F !important;
+}
+
+.react-datepicker-popper {
+  z-index: 10 !important;
+}
+
+/* Time Picker Specific */
+.react-datepicker__time-container {
+  width: 100px !important;
+}
+
+.react-datepicker__time-container .react-datepicker__time .react-datepicker__time-box {
+  width: 100px !important;
+}
+
+.react-datepicker__navigation--next--with-time:not(.react-datepicker__navigation--next--with-today-button) {
+  right: 85px !important;
+}
+
+.react-datepicker__time-container .react-datepicker__time .react-datepicker__time-box ul.react-datepicker__time-list li.react-datepicker__time-list-item:hover {
+  background-color: #176623 !important;
+  color: white;
+}
+
+/* Navigation Chevron Adjustments */
+.react-datepicker__navigation {
+  top: 8px !important;
+}
+
+.react-datepicker__navigation-icon::before {
+  top: 10px !important;
+}
+
+

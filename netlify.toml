@@ -1,0 +1,5 @@
+[[redirects]]
+  from   = "/api/*"                                   # what the browser calls
+  to     = "http://way-provider.runasp.net/api/:splat" # your HTTP API
+  status = 200                                        # proxy, don’t redirect
+  force  = true                                       # ignore any static file with same name
